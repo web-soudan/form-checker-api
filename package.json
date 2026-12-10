@@ -8,8 +8,8 @@
     "secret": "wrangler secret put ANTHROPIC_API_KEY"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241022.0",
+    "@cloudflare/workers-types": "^4.20260702.1",
     "typescript": "^5.5.2",
-    "wrangler": "^3.80.0"
+    "wrangler": "^4.172.1"
   }
 }
